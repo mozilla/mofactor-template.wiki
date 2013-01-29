@@ -1,0 +1,1 @@
+Everything needed to get the app up and running for local development.
